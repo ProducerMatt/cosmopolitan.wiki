@@ -7,11 +7,10 @@ more!
 
 ![Screenshot from 2023-09-04 21-12-11](https://github.com/jart/cosmopolitan/assets/41098605/21d75248-9b56-48a4-961b-f5bc582c4ad8)
 
-# How to build `python.com`?
+## Build Instructions
 
 ```sh
-git clone https://github.com/jart/cosmopolitan
-cd cosmopolitan
+git clone https://github.com/jart/cosmopolitan && cd cosmopolitan
 make o//third_party/python/python.com   # this will build python.com only
 make o//third_party/python              # this will run CPython stdlib tests as well
 ./o/third_party/python/python.com
@@ -20,7 +19,7 @@ As part of the repo, `python.com` can be built as a `Makefile` target. The
 configuration and build requirements for `python.com` are specified in
 `o//third_party/python/python.mk` -- no need to run `./configure`.
 
-# Features
+## Features
 
 * The files comprising the CPython 3.6.14 standard library are stored within the
   executable itself, which you can view by:
@@ -79,7 +78,7 @@ with cosmo.ftrace() as f:
     foo(2,3)
 ```
 
-# References
+## References
 
 Reading through some of the issues/PRs related to the development of
 `python.com` in the Cosmopolitan Libc repo would help understand how `python.com` came
