@@ -1,5 +1,3 @@
-#### `o//third_party/python/python.com`
-
 The `third_party/python` folder in the repo contains a copy of the CPython
 3.6.14 source code, with several patches to improve performance and make use of
 all the goodies offered by Cosmopolitan Libc, which include: loading pure-python
@@ -9,7 +7,7 @@ more!
 
 ![Screenshot from 2023-09-04 21-12-11](https://github.com/jart/cosmopolitan/assets/41098605/21d75248-9b56-48a4-961b-f5bc582c4ad8)
 
-##### How to build `python.com`?
+# How to build `python.com`?
 
 ```sh
 git clone https://github.com/jart/cosmopolitan
@@ -22,7 +20,7 @@ As part of the repo, `python.com` can be built as a `Makefile` target. The
 configuration and build requirements for `python.com` are specified in
 `o//third_party/python/python.mk` -- no need to run `./configure`.
 
-##### Features
+# Features
 
 * The files comprising the CPython 3.6.14 standard library are stored within the
   executable itself, which you can view by:
@@ -81,7 +79,7 @@ with cosmo.ftrace() as f:
     foo(2,3)
 ```
 
-##### References
+# References
 
 Reading through some of the issues/PRs related to the development of
 `python.com` in the Cosmopolitan Libc repo would help understand how `python.com` came
@@ -89,5 +87,3 @@ to be:
 - https://github.com/jart/cosmopolitan/pull/425 
 - https://github.com/jart/cosmopolitan/pull/285 
 - https://github.com/jart/cosmopolitan/issues/141
-
---------
