@@ -4,38 +4,39 @@ Welcome to the cosmopolitan wiki!
 
 ### Games
 
-- o//examples/nesemu1.com
+- o//examples/nesemu1.com: command-line NES emulator
 - o//examples/hangman.com
-- o//tool/viz/life.com
-- o//tool/viz/deathstar.com
+- o//tool/viz/life.com: [Conway's game of life, Windows GUI included](https://justine.lol/apelife/)
+- o//tool/viz/deathstar.com: animation of the Death Star
 
 ### Languages
 
 - [o//third_party/python/python.com](https://github.com/jart/cosmopolitan/wiki/python.com)
-- o//third_party/quickjs/qjs.com
-- o//third_party/make/make.com
-- o//third_party/lua/lua.com
-- o//third_party/sqlite3/sqlite3.com
-- o//third_party/awk/awk.com
-- o//third_party/sed/sed.com
-- o//third_party/tidy/tidy.com
-- o//tool/lambda/tromp.com
-- o//tool/plinko/plinko.com
+- o//third_party/quickjs/qjs.com: QuickJS Javascript interpreter
+- o//third_party/make/make.com: [Landlock Make](https://justine.lol/make/), GNU Make with Makefile-determined process sandboxing
+- o//third_party/lua/lua.com: Lua 5.4.3, can be turned into your own CLI app with Redbean-style ZIP magic
+- o//third_party/sqlite3/sqlite3.com: SQLite3 database client/manager
+- o//third_party/awk/awk.com: Portable AWK text processor
+- o//third_party/sed/sed.com: Portable sed text processor
+- o//third_party/tidy/tidy.com: tidy and pretty-print XML/HTML/XHTML
+- o//tool/lambda/lambda.com: [Binary Lambda Calculus processor](https://justine.lol/lambda/), user-friendly
+- o//tool/lambda/tromp.com: TODO 
+- o//tool/plinko/plinko.com: aggressively over-optimized Lisp interpreter. May require changing security settings on your distro.
 
 ### Compilers
 
-- o//third_party/chibicc/chibicc.com
-- o//third_party/quickjs/qjsc.com
-- o//third_party/python/pyobj.com
-- o//third_party/lua/luac.com
+- o//third_party/chibicc/chibicc.com: [rui314's small C compiler](https://github.com/rui314/chibicc), built alongside a book on compiler development
+- o//third_party/quickjs/qjsc.com: quickjs JavaScript compiler
+- o//third_party/python/pyobj.com: Python compiler/objectifier
+- o//third_party/lua/luac.com: Lua compiler
 
 ### Security
 
-- o//tool/build/pledge.com
-- o//tool/build/mktemper.com
+- o//tool/build/pledge.com: [User-friendly per-program capability sandboxing](https://justine.lol/pledge/) for Linux systems
+- o//tool/build/unveil.com: [User-friendly per-program filesystem sandboxing](https://justine.lol/pledge/) for Linux systems
+- o//tool/build/mktemper.com: stronger mktemp for shell scripts
 - o//tool/build/sha256sum.com
-- o//tool/build/unveil.com
-- o//examples/getrandom.com
+- o//examples/getrandom.com: examine various sources of randomness (or not-so-randomness)
 
 ### Build Tools
 
@@ -60,12 +61,12 @@ Welcome to the cosmopolitan wiki!
 
 ### Terminal
 
-- o//examples/script.com
-- o//examples/ttyinfo.com
+- o//examples/script.com: [record and playback terminal sessions](https://man.openbsd.org/script.7). From OpenBSD
+- o//examples/ttyinfo.com: examine what keypresses your terminal is passing to programs
 
 ### Editors
 
-- o//examples/kilo.com
+- o//examples/kilo.com: tiny, nano-esque edito
 
 ### Shells
 
