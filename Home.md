@@ -11,7 +11,7 @@ Welcome to the cosmopolitan wiki!
 
 ### Languages
 
-- [o//third_party/python/python.com](https://github.com/jart/cosmopolitan/wiki/Languages#othird_partypythonpythoncom)
+- [o//third_party/python/python.com](https://github.com/jart/cosmopolitan/wiki/python.com)
 - o//third_party/quickjs/qjs.com
 - o//third_party/make/make.com
 - o//third_party/lua/lua.com
